@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Programs - George Brown Polytechnic</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+
+  <!-- Header Section -->
+  <header  id="top">
+    <div class="header-top">
+      <div class="brand">
+        <img src="images/gbc-logo.svg" alt="George Brown College logo" class="logo">
+        <span>George Brown Polytechnic</span>
+      </div>
+
+      <nav class="main-nav">
+        <ul>
+          <li><a href="#overview">Overview</a></li>
+          <li><a href="#finder">Program Finder</a></li>
+          <li><a href="#international">International</a></li>
+          <li><a href="#costs">Costs</a></li>
+          <li><a href="#faqs">FAQs</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-left">
+        <p class="eyebrow">Redesign Responsive Website</p>
+        <h1>Welcome! <br>Find your program here</h1>
+        <p class="hero-copy">
+          A redesigned George Brown Polytechnic programs page focused on clarity,
+          simple navigation, and faster access to important information.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#finder" class="btn btn-full">Explore Programs</a>
+          <a href="#contact" class="btn btn-inverse">Contact Us</a>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="hero-card">
+          <h2>Quick Program Search</h2>
+          <form class="search-box">
+            <input type="text" placeholder="Search program name...">
+            <button type="submit"><i class="fa-solid fa-magnifying-glass"></i></button>
+          </form>
+
+          <div class="quick-tags">
+            <span>Design</span>
+            <span>Business</span>
+            <span>Health</span>
+            <span>Technology</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- OVERVIEW -->
+  <section class="section-menu" id="overview">
+    <h1>Overview</h1>
+    <div class="menu-grid">
+
+      <div class="menu-card hover-card">
+        <i class="fa-solid fa-circle-info"></i>
+        <h2>Introduction</h2>
+        <p>Quick overview of the programs page and how it is organized.</p>
+
+        <div class="hover-detail">
+          <p>
+            This redesign improves the original programs page by reducing information overload
+            and helping users focus on search, filters, and key details first.
+          </p>
+        </div>
+      </div>
+
+      <div class="menu-card hover-card">
+        <i class="fa-solid fa-map-signs"></i>
+        <h2>How to Start</h2>
+        <p>Simple steps for new students from exploration to application.</p>
+
+        <div class="hover-detail">
+          <p>1. Search programs by keyword or category.</p>
+          <p>2. Use filters and choose a start year.</p>
+          <p>3. Review tuition, FAQs, and requirements.</p>
+        </div>
+      </div>
+
+      <a href="#availability" class="menu-card">
+        <i class="fa-solid fa-calendar-check"></i>
+        <h2>Links</h2>
+        <p>Check whether a program is open, upcoming, or currently unavailable.</p>
+      </a>
+
+      <a href="#finder" class="menu-card">
+        <i class="fa-solid fa-filter"></i>
+        <h2>Find Your Programs</h2>
+        <p>Search and filter programs by category, credential, or intake year.</p>
+      </a>
+    </div>
+  </section>
+
+  <!-- PROGRAMS -->
+  <section class="section-featured" id="finder">
+    <h1>Programs</h1>
+    <p class="section-intro">
+      Search, filter, and browse programs by intake year in one place.
+    </p>
+
+    <div class="finder-toolbar">
+      <div class="finder-search-wrap">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" id="programSearch" placeholder="Search a program...">
+        <button type="button" id="filterToggle" class="filter-btn">
+          <i class="fa-solid fa-sliders"></i> Filters
+        </button>
+      </div>
+
+      <div class="filter-panel" id="filterPanel">
+        <select>
+          <option>All Schools</option>
+          <option>School of Design</option>
+          <option>Business</option>
+          <option>Health Sciences</option>
+          <option>Technology</option>
+        </select>
+
+        <select>
+          <option>All Credentials</option>
+          <option>Certificate</option>
+          <option>Diploma</option>
+          <option>Advanced Diploma</option>
+          <option>Degree</option>
+        </select>
+
+        <select>
+          <option>Study Mode</option>
+          <option>Full-time</option>
+          <option>Part-time</option>
+          <option>Online</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="tab-buttons">
+      <button type="button" class="tab-btn active" data-tab="tab-2025">2025–2026</button>
+      <button type="button" class="tab-btn" data-tab="tab-2026">2026–2027</button>
+    </div>
+
+    <div class="tab-content active" id="tab-2025">
+      <div class="program-grid">
+        <article class="program-card">
+          <h2>Graphic Design</h2>
+          <p>Diploma</p>
+          <div class="year-group">
+            <span class="program-year">Fall 2026</span>
+            <span class="program-year">Spring 2027</span>
+          </div>
+          <div class="program-overlay">
+            <p><strong>Program Code:</strong> G102</p>
+            <p><strong>Length:</strong> 3 Years</p>
+            <p><strong>Campus:</strong> Waterfront</p>
+          </div>
+        </article>
+
+        <article class="program-card">
+          <h2>Interaction Design</h2>
+          <p>Diploma</p>
+          <div class="year-group">
+            <span class="program-year">Fall 2026</span>
+            <span class="program-year">Spring 2027</span>
+          </div>
+          <div class="program-overlay">
+            <p><strong>Program Code:</strong> G113</p>
+            <p><strong>Length:</strong> 3 Years</p>
+            <p><strong>Campus:</strong> Waterfront</p>
+          </div>
+        </article>
+
+        <article class="program-card">
+          <h2>Game - Art</h2>
+          <p>Post-Secondary Certificate</p>
+          <div class="year-group">
+            <span class="program-year">Fall 2026</span>
+            <span class="program-year">Spring 2027</span>
+          </div>
+          <div class="program-overlay">
+            <p><strong>Program Code:</strong> G119</p>
+            <p><strong>Length:</strong> 3 Years</p>
+            <p><strong>Campus:</strong> Waterfront</p>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <div class="tab-content" id="tab-2026">
+      <div class="program-grid">
+        <article class="program-card">
+          <h2>Game Design</h2>
+          <p>Advanced Diploma</p>
+          <div class="year-group">
+            <span class="program-year">Fall 2026</span>
+          </div>
+          <div class="program-overlay">
+            <p><strong>Program Code:</strong> G405</p>
+            <p><strong>Length:</strong> 3 Years</p>
+            <p><strong>Campus:</strong> Waterfront</p>
+          </div>
+        </article>
+
+        <article class="program-card">
+          <h2>Computer Programming</h2>
+          <p>Diploma</p>
+          <div class="year-group">
+            <span class="program-year">Fall 2026</span>
+          </div>
+          <div class="program-overlay">
+            <p><strong>Program Code:</strong> T141</p>
+            <p><strong>Length:</strong> 2 Years</p>
+            <p><strong>Campus:</strong> Casa Loma</p>
+          </div>
+        </article>
+
+        <article class="program-card">
+          <h2>Fashion Techniques and Design</h2>
+          <p>Diploma</p>
+          <div class="year-group">
+            <span class="program-year">Winter 2027</span>
+          </div>
+          <div class="program-overlay">
+            <p><strong>Program Code:</strong> F113</p>
+            <p><strong>Length:</strong> 2 Years</p>
+            <p><strong>Campus:</strong> Waterfront</p>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <div class="viewbook-wrap">
+      <a href="https://www.georgebrown.ca/media/gbp-viewbook-2026-2027" class="btn btn-full">View Program Viewbook</a>
+    </div>
+  </section>
+
+  <!-- Main Information -->
+  <section class="section-portfolio">
+    <h1>Main Information</h1>
+    <div class="main-grid">
+      <article class="info-box">
+        <i class="fa-solid fa-star"></i>
+        <h2>What We Offer</h2>
+        <p>
+          A better overview of programs, credentials, and pathways so users can understand their options more quickly.
+        </p>
+      </article>
+
+      <article class="info-box" id="international">
+        <i class="fa-solid fa-earth-americas"></i>
+        <h2>For International Students</h2>
+        <p>
+          Important information for international applicants is clearly separated instead of mixed into the main program list.
+        </p>
+      </article>
+
+      <article class="info-box" id="costs">
+        <i class="fa-solid fa-dollar-sign"></i>
+        <h2>Costs</h2>
+        <p>
+          Tuition and fee information should be visible in a simplified section for faster decision-making.
+        </p>
+      </article>
+
+      <article class="info-box">
+        <i class="fa-solid fa-book-open"></i>
+        <h2>Program Requirements</h2>
+        <p>
+          Admission requirements and application details are grouped clearly so students can review them quickly.
+        </p>
+      </article>
+
+      <article class="info-box" id="faqs">
+        <i class="fa-solid fa-comments"></i>
+        <h2>Programs FAQs</h2>
+        <p>
+          Common questions appear in one clean section so users do not need to open many separate pages.
+        </p>
+      </article>
+
+      <article class="info-box">
+        <i class="fa-solid fa-heart"></i>
+        <h2>You Might Like...</h2>
+        <p>
+          Suggested related programs help students discover similar options without needing to start over.
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Links -->
+  <section class="section-campus" id="availability">
+    <h1>Links</h1>
+    <div class="campus-grid">
+      <div class="campus-card">
+        <i class="fa-solid fa-circle-check"></i>
+        <h2>Open Programs</h2>
+        <p>Programs currently accepting applications are clearly labeled for quick access.</p>
+      </div>
+
+      <div class="campus-card">
+        <i class="fa-solid fa-hourglass-half"></i>
+        <h2>Upcoming</h2>
+        <p>Students can see future start dates without needing to open a separate page.</p>
+      </div>
+
+      <div class="campus-card">
+        <i class="fa-solid fa-building-columns"></i>
+        <h2>Department Info</h2>
+        <p>You can always check every department information through our main website.</p>
+      </div>
+
+      <div class="campus-card">
+        <i class="fa-solid fa-file-shield"></i>
+        <h2>Policies</h2>
+        <p>Policies are listed in alphabetical order. Key sections of each policy are shown below the main policy name.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick Actions -->
+  <section class="section-testimonials">
+    <div class="section-testimonials-inner">
+      <h1>Quick Actions</h1>
+      <div class="cta-grid">
+        <a href="https://www.georgebrown.ca/apply" class="cta-card">
+          <i class="fa-solid fa-file-circle-check"></i>
+          <h2>Apply Now</h2>
+          <p>Start your application with a clear and prominent action button.</p>
+        </a>
+
+        <a href="#contact" class="cta-card">
+          <i class="fa-solid fa-envelope"></i>
+          <h2>Contact Us</h2>
+          <p>Get help quickly without searching through multiple support pages.</p>
+        </a>
+
+        <a href="https://www.georgebrown.ca/current-students/services/counselling/urgent-resources" class="cta-card">
+          <i class="fa-solid fa-headset"></i>
+          <h2>24/7 Live Support</h2>
+          <p>A fast support option for students who need emergency and immediate guidance.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section-form" id="contact">
+    <h1>Contact Us</h1>
+
+    <form method="post" action="#" class="contact-form">
+      <label for="name">Name</label>
+      <input type="text" name="name" id="name" placeholder="your name" required>
+
+      <label for="email">Email</label>
+      <input type="email" name="email" id="email" placeholder="your email" required>
+
+      <label for="find-us">What do you need help with?</label>
+      <select name="find-us" id="find-us">
+        <option value="programs">Programs</option>
+        <option value="international">International Students</option>
+        <option value="application">Application</option>
+        <option value="tuition">Tuition & Fees</option>
+      </select>
+
+      <label for="comments">Comments</label>
+      <textarea name="comments" id="comments" placeholder="your comments"></textarea>
+
+      <input type="submit" value="Send Message">
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="section-footer">
+      <nav>
+        <ul class="footer-nav">
+          <li><a href="#overview">overview</a></li>
+          <li><a href="#finder">programs</a></li>
+          <li><a href="#international">more</a></li>
+          <li><a href="#contact">contact</a></li>
+        </ul>
+      </nav>
+
+      <nav>
+        <ul class="footer-social">
+          <li><a href="https://www.facebook.com/gbpolytech"><i class="fa-brands fa-square-facebook"></i></a></li>
+          <li><a href="https://x.com/GBPolytech"><i class="fa-brands fa-square-x-twitter"></i></a></li>
+          <li><a href="https://www.instagram.com/gbcollege"><i class="fa-brands fa-square-instagram"></i></a></li>
+          <li><a href="https://youtube.com/@gbpolytech"><i class="fa-brands fa-youtube"></i></a></li>
+          <li><a href="https://www.linkedin.com/school/gbpolytech/"><i class="fa-brands fa-linkedin"></i></a></li>
+          <li><a href="https://www.tiktok.com/@gbpolytech"><i class="fa-brands fa-tiktok"></i></a></li>
+        </ul>
+      </nav>
+
+      <p>Copyright © GBC 2026 - Redesign by Jui Ping Kang</p>
+    </div>
+  </footer>
+
+  <a href="#top" class="back-to-top">
+  <i class="fa-solid fa-arrow-up"></i>
+</a>
+
+  <script src="script.js"></script>
+</body>
+</html>
